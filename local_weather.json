@@ -1,82 +1,82 @@
 [
     {
         "icaoId": "RCTP",
-        "obsTime": 1796517000,
-        "rawOb": "METAR RCTP 060030Z 17004KT 140V220 9999 FEW015 SCT200 26/21 Q1013 NOSIG RMK A2994(I)",
+        "obsTime": 1796544000,
+        "rawOb": "METAR RCTP 060800Z 24006KT 9999 FEW015 SCT150 29/23 Q1012 NOSIG RMK A2989(X)",
         "visib": "6.2",
         "status": "updated",
         "source": "AOAWS",
-        "fetchedAt": 1796517370,
-        "checkedAt": 1796517369
+        "fetchedAt": 1796544417,
+        "checkedAt": 1796544415
     },
     {
         "icaoId": "RCSS",
-        "obsTime": 1796517000,
-        "rawOb": "METAR RCSS 060030Z VRB01KT 9999 FEW020 SCT050 27/20 Q1013 NOSIG RMK A2994(Q)",
+        "obsTime": 1796544000,
+        "rawOb": "METAR RCSS 060800Z 08005KT 320V120 9999 FEW020 SCT100 BKN200 30/19 Q1012 NOSIG RMK A2989(K)",
         "visib": "6.2",
         "status": "updated",
         "source": "AOAWS",
-        "fetchedAt": 1796517370,
-        "checkedAt": 1796517369
+        "fetchedAt": 1796544417,
+        "checkedAt": 1796544415
     },
     {
         "icaoId": "RCKH",
-        "obsTime": 1796517000,
-        "rawOb": "METAR RCKH 060030Z 14016KT 110V180 9999 FEW020 BKN090 29/20 Q1013 NOSIG RMK A2993(R)",
+        "obsTime": 1796544000,
+        "rawOb": "METAR RCKH 060800Z 14016G26KT 100V170 9999 FEW020 SCT140 BKN220 30/22 Q1011 NOSIG RMK A2987(G)",
         "visib": "6.2",
         "status": "updated",
         "source": "AOAWS",
-        "fetchedAt": 1796517370,
-        "checkedAt": 1796517369
+        "fetchedAt": 1796544417,
+        "checkedAt": 1796544415
     },
     {
         "icaoId": "RCMQ",
-        "obsTime": 1796517000,
-        "rawOb": "METAR RCMQ 060030Z 14003KT 9999 FEW012 SCT200 25/22 Q1015 NOSIG RMK A2997",
+        "obsTime": 1796544000,
+        "rawOb": "METAR RCMQ 060800Z 27005KT 9999 FEW012 SCT060 BKN100 28/23 Q1013 NOSIG RMK A2991",
         "visib": "6.2",
         "status": "updated",
         "source": "AOAWS",
-        "fetchedAt": 1796517370,
-        "checkedAt": 1796517369
+        "fetchedAt": 1796544417,
+        "checkedAt": 1796544415
     },
     {
         "icaoId": "RCBS",
-        "obsTime": 1796517000,
-        "rawOb": "METAR RCBS 060030Z VRB01KT 2500 BR SCT007 BKN014 BKN030 24/24 Q1013 NOSIG RMK A2992(J)",
-        "visib": "1.55",
+        "obsTime": 1796544000,
+        "rawOb": "METAR RCBS 060800Z VRB02KT 6000 FEW011 BKN140 25/24 Q1011 BECMG 5000 BR RMK A2986(C)",
+        "visib": "3.73",
         "status": "updated",
         "source": "AOAWS",
-        "fetchedAt": 1796517370,
-        "checkedAt": 1796517369
+        "fetchedAt": 1796544417,
+        "checkedAt": 1796544415
     },
     {
         "icaoId": "RCNN",
-        "obsTime": 1796517000,
-        "rawOb": "METAR RCNN 060030Z 12002KT 9999 VCSH FEW012 SCT040 BKN060 27/22 Q1014 NOSIG RMK A2994 VCSH W",
+        "obsTime": 1796544000,
+        "rawOb": "METAR RCNN 060800Z 19009KT 9999 FEW012 SCT030 BKN060 29/20 Q1011 NOSIG RMK A2987",
         "visib": "6.2",
         "status": "updated",
         "source": "AOAWS",
-        "fetchedAt": 1796517370,
-        "checkedAt": 1796517369
+        "fetchedAt": 1796544417,
+        "checkedAt": 1796544415
     },
     {
         "icaoId": "RCYU",
-        "obsTime": 1796517000,
-        "rawOb": "METAR RCYU 060030Z 24004KT 9999 FEW012 SCT040 BKN060 25/21 Q1015 NOSIG RMK A2998",
+        "obsTime": 1796544000,
+        "rawOb": "METAR RCYU 060800Z 17011KT 9999 VCSH FEW010 SCT020 BKN040 28/25 Q1013 NOSIG RMK A2992 VCSH NW",
         "visib": "6.2",
         "status": "updated",
         "source": "AOAWS",
-        "fetchedAt": 1796517370,
-        "checkedAt": 1796517369
+        "fetchedAt": 1796544417,
+        "checkedAt": 1796544415
     },
     {
         "icaoId": "RCQC",
-        "obsTime": 1796517000,
-        "rawOb": "METAR RCQC 060030Z 17009KT 9999 FEW012 SCT200 28/26 Q1013 NOSIG RMK A2992",
+        "obsTime": 1796544000,
+        "rawOb": "METAR RCQC 060800Z 18009KT 9999 FEW012 SCT060 BKN120 28/26 Q1011 NOSIG RMK A2987",
         "visib": "6.2",
         "status": "updated",
         "source": "AOAWS",
-        "fetchedAt": 1796517370,
-        "checkedAt": 1796517369
+        "fetchedAt": 1796544417,
+        "checkedAt": 1796544415
     }
 ]
