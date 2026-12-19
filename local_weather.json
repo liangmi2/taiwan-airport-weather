@@ -1,82 +1,82 @@
 [
     {
         "icaoId": "RCTP",
-        "obsTime": 1797667200,
-        "rawOb": "METAR RCTP 190800Z 06016KT 9999 -RA FEW006 BKN008 BKN060 20/19 Q1016 NOSIG RMK A3003 RA AMT 0.2MM(X)",
-        "visib": "6.2",
+        "obsTime": 1797688800,
+        "rawOb": "METAR RCTP 191400Z 02019G30KT 350V050 2500 +RA SCT005 BKN010 BKN018 17/17 Q1021 WS ALL RWY NOSIG RMK A3016 RA AMT 10.4MM(P)",
+        "visib": "1.55",
         "status": "updated",
         "source": "AOAWS",
-        "fetchedAt": 1797667549,
-        "checkedAt": 1797667548
+        "fetchedAt": 1797688970,
+        "checkedAt": 1797688969
     },
     {
         "icaoId": "RCSS",
-        "obsTime": 1797667200,
-        "rawOb": "METAR RCSS 190800Z 11009KT 4000 -RA SCT005 SCT014 BKN025 20/18 Q1017 RERA NOSIG RMK A3004 RA AMT 4.6MM(Z)",
-        "visib": "2.49",
+        "obsTime": 1797688800,
+        "rawOb": "METAR RCSS 191400Z 13005KT 3000 RA SCT005 BKN016 BKN025 19/18 Q1020 NOSIG RMK A3013 RA AMT 4.8MM(S)",
+        "visib": "1.86",
         "status": "updated",
         "source": "AOAWS",
-        "fetchedAt": 1797667549,
-        "checkedAt": 1797667548
+        "fetchedAt": 1797688970,
+        "checkedAt": 1797688969
     },
     {
         "icaoId": "RCKH",
-        "obsTime": 1797667200,
-        "rawOb": "METAR RCKH 190800Z 34004KT 260V050 9999 FEW011 SCT019 BKN027 25/20 Q1014 NOSIG RMK A2996(T)",
-        "visib": "6.2",
+        "obsTime": 1797688800,
+        "rawOb": "METAR RCKH 191400Z 03004KT 360V080 7000 FEW015 SCT030 BKN120 23/21 Q1017 NOSIG RMK A3004(F)",
+        "visib": "4.35",
         "status": "updated",
         "source": "AOAWS",
-        "fetchedAt": 1797667549,
-        "checkedAt": 1797667548
+        "fetchedAt": 1797688970,
+        "checkedAt": 1797688969
     },
     {
         "icaoId": "RCMQ",
-        "obsTime": 1797667200,
-        "rawOb": "METAR RCMQ 190800Z 03004KT 6000 -RA SCT004 OVC030 21/20 Q1016 BECMG 3000 -RA BR RMK A3002 RA AMT T APCH CLD SCT004",
-        "visib": "3.73",
+        "obsTime": 1797688800,
+        "rawOb": "METAR RCMQ 191400Z 02016KT 2000 RA BR SCT002 BKN003 OVC016 19/18 Q1020 RMK A3012 RA AMT 7.0MM",
+        "visib": "1.24",
         "status": "updated",
         "source": "AOAWS",
-        "fetchedAt": 1797667549,
-        "checkedAt": 1797667548
+        "fetchedAt": 1797688970,
+        "checkedAt": 1797688969
     },
     {
         "icaoId": "RCBS",
-        "obsTime": 1797667200,
-        "rawOb": "METAR RCBS 190800Z 06014KT 9999 FEW018 SCT025 BKN035 18/14 Q1018 NOSIG RMK A3007(J)",
+        "obsTime": 1797685200,
+        "rawOb": "METAR RCBS 191300Z 06008KT 9999 -DZ FEW009 SCT017 BKN030 16/16 Q1021 NOSIG RMK A3017(V)",
         "visib": "6.2",
         "status": "updated",
         "source": "AOAWS",
-        "fetchedAt": 1797667549,
-        "checkedAt": 1797667548
+        "fetchedAt": 1797688970,
+        "checkedAt": 1797688969
     },
     {
         "icaoId": "RCNN",
-        "obsTime": 1797667200,
-        "rawOb": "METAR RCNN 190800Z 35001KT 4000 2000SW -RA BR SCT010 BKN021 BKN040 22/19 Q1016 NOSIG RMK A3000 RA AMT 2.6MM",
-        "visib": "2.49",
-        "status": "updated",
-        "source": "AOAWS",
-        "fetchedAt": 1797667549,
-        "checkedAt": 1797667548
-    },
-    {
-        "icaoId": "RCYU",
-        "obsTime": 1797667200,
-        "rawOb": "METAR RCYU 190800Z 32002KT 5000 -RA BR FEW010 SCT025 BKN040 22/21 Q1017 NOSIG RMK A3003 RA AMT 1.8MM",
+        "obsTime": 1797688800,
+        "rawOb": "METAR RCNN 191400Z 35005KT 5000 BR FEW008 SCT018 BKN030 21/19 Q1018 RMK A3007",
         "visib": "3.11",
         "status": "updated",
         "source": "AOAWS",
-        "fetchedAt": 1797667549,
-        "checkedAt": 1797667548
+        "fetchedAt": 1797688970,
+        "checkedAt": 1797688969
+    },
+    {
+        "icaoId": "RCYU",
+        "obsTime": 1797688800,
+        "rawOb": "METAR RCYU 191400Z 21005KT 9999 FEW012 BKN060 21/19 Q1018 RMK A3006",
+        "visib": "6.2",
+        "status": "updated",
+        "source": "AOAWS",
+        "fetchedAt": 1797688970,
+        "checkedAt": 1797688969
     },
     {
         "icaoId": "RCQC",
-        "obsTime": 1797667200,
-        "rawOb": "METAR RCQC 190800Z 02015KT 6000 -RA SCT005 BKN010 BKN020 24/21 Q1015 NOSIG RMK A2999 RA AMT 0.5MM",
-        "visib": "3.73",
+        "obsTime": 1797688800,
+        "rawOb": "METAR RCQC 191400Z 02020G30KT 4800 -RA BR SCT004 BKN008 OVC018 21/20 Q1019 RMK A3009 RA AMT 0.4MM",
+        "visib": "2.98",
         "status": "updated",
         "source": "AOAWS",
-        "fetchedAt": 1797667549,
-        "checkedAt": 1797667548
+        "fetchedAt": 1797688970,
+        "checkedAt": 1797688969
     }
 ]
