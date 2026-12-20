@@ -1,82 +1,82 @@
 [
     {
         "icaoId": "RCTP",
-        "obsTime": 1797723480,
-        "rawOb": "SPECI RCTP 192338Z 03015KT 5000 -RA SCT005 BKN012 BKN025 14/13 Q1025 RERA WS ALL RWY NOSIG RMK A3029(U)",
-        "visib": "3.11",
-        "status": "updated",
-        "source": "AOAWS",
-        "fetchedAt": 1797724662,
-        "checkedAt": 1797724661
-    },
-    {
-        "icaoId": "RCSS",
-        "obsTime": 1797723000,
-        "rawOb": "METAR RCSS 192330Z VRB04KT 8000 -RA FEW008 SCT013 BKN020 14/12 Q1026 NOSIG RMK A3031(I)",
-        "visib": "4.97",
-        "status": "updated",
-        "source": "AOAWS",
-        "fetchedAt": 1797724662,
-        "checkedAt": 1797724661
-    },
-    {
-        "icaoId": "RCKH",
-        "obsTime": 1797723000,
-        "rawOb": "METAR RCKH 192330Z 33010KT 290V020 9999 -RA FEW010 SCT020 BKN030 18/14 Q1018 NOSIG RMK A3008(S)",
-        "visib": "6.2",
-        "status": "updated",
-        "source": "AOAWS",
-        "fetchedAt": 1797724662,
-        "checkedAt": 1797724661
-    },
-    {
-        "icaoId": "RCMQ",
-        "obsTime": 1797723900,
-        "rawOb": "SPECI RCMQ 192345Z 01023G33KT 9999 -RA FEW004 BKN010 BKN030 13/12 Q1022 NOSIG RMK A3018",
-        "visib": "6",
-        "status": "updated",
-        "source": "AviationWeather",
-        "fetchedAt": 1797724663,
-        "checkedAt": 1797724661
-    },
-    {
-        "icaoId": "RCBS",
-        "obsTime": 1797723000,
-        "rawOb": "METAR RCBS 192330Z 03009KT 9999 -DZ SCT010 BKN014 BKN060 13/12 Q1025 NOSIG RMK A3027(B)",
-        "visib": "6.2",
-        "status": "updated",
-        "source": "AOAWS",
-        "fetchedAt": 1797724662,
-        "checkedAt": 1797724661
-    },
-    {
-        "icaoId": "RCNN",
-        "obsTime": 1797723000,
-        "rawOb": "METAR RCNN 192330Z 01017G30KT 9999 FEW008 BKN025 BKN040 14/11 Q1020 NOSIG RMK A3012",
-        "visib": "6.2",
-        "status": "updated",
-        "source": "AOAWS",
-        "fetchedAt": 1797724662,
-        "checkedAt": 1797724661
-    },
-    {
-        "icaoId": "RCYU",
-        "obsTime": 1797723000,
-        "rawOb": "METAR RCYU 192330Z 02018KT 7000 -RA FEW008 BKN025 BKN040 19/16 Q1020 NOSIG RMK A3013",
+        "obsTime": 1797737400,
+        "rawOb": "METAR RCTP 200330Z 02014KT 7000 -RA FEW008 BKN013 BKN025 13/12 Q1027 WS R05R NOSIG RMK A3034(F)",
         "visib": "4.35",
         "status": "updated",
         "source": "AOAWS",
-        "fetchedAt": 1797724662,
-        "checkedAt": 1797724661
+        "fetchedAt": 1797738888,
+        "checkedAt": 1797738887
+    },
+    {
+        "icaoId": "RCSS",
+        "obsTime": 1797737400,
+        "rawOb": "METAR RCSS 200330Z 08004KT 020V130 9999 -RA SCT008 BKN018 BKN025 14/11 Q1026 NOSIG RMK A3032(R)",
+        "visib": "6.2",
+        "status": "updated",
+        "source": "AOAWS",
+        "fetchedAt": 1797738888,
+        "checkedAt": 1797738887
+    },
+    {
+        "icaoId": "RCKH",
+        "obsTime": 1797737400,
+        "rawOb": "METAR RCKH 200330Z 01010KT 9999 -RA FEW015 SCT033 BKN040 17/14 Q1020 NOSIG RMK A3012(B)",
+        "visib": "6.2",
+        "status": "updated",
+        "source": "AOAWS",
+        "fetchedAt": 1797738888,
+        "checkedAt": 1797738887
+    },
+    {
+        "icaoId": "RCMQ",
+        "obsTime": 1797738300,
+        "rawOb": "SPECI RCMQ 200345Z 01023G33KT 9999 FEW003 BKN012 BKN060 14/12 Q1024 NOSIG RMK A3025",
+        "visib": "6.2",
+        "status": "updated",
+        "source": "AOAWS",
+        "fetchedAt": 1797738888,
+        "checkedAt": 1797738887
+    },
+    {
+        "icaoId": "RCBS",
+        "obsTime": 1797737400,
+        "rawOb": "METAR RCBS 200330Z 03011KT 350V060 9999 FEW018 SCT035 BKN120 15/10 Q1026 NOSIG RMK A3030(L)",
+        "visib": "6.2",
+        "status": "updated",
+        "source": "AOAWS",
+        "fetchedAt": 1797738888,
+        "checkedAt": 1797738887
+    },
+    {
+        "icaoId": "RCNN",
+        "obsTime": 1797737400,
+        "rawOb": "METAR RCNN 200330Z 02024G34KT 9999 FEW010 BKN030 BKN050 19/13 Q1020 NOSIG RMK A3014",
+        "visib": "6.2",
+        "status": "updated",
+        "source": "AOAWS",
+        "fetchedAt": 1797738888,
+        "checkedAt": 1797738887
+    },
+    {
+        "icaoId": "RCYU",
+        "obsTime": 1797737520,
+        "rawOb": "SPECI RCYU 200332Z 02013G24KT 9999 -RA FEW012 BKN030 BKN050 20/14 Q1022 NOSIG RMK A3018",
+        "visib": "6.2",
+        "status": "updated",
+        "source": "AOAWS",
+        "fetchedAt": 1797738888,
+        "checkedAt": 1797738887
     },
     {
         "icaoId": "RCQC",
-        "obsTime": 1797723540,
-        "rawOb": "SPECI RCQC 192339Z 01029G39KT 5000 VCSH BR SCT006 BKN012 OVC020 17/15 Q1023 NOSIG RMK A3021 VCSH NE",
-        "visib": "3.11",
+        "obsTime": 1797737400,
+        "rawOb": "METAR RCQC 200330Z 03025G38KT 9000 VCSH SCT006 BKN018 BKN025 18/15 Q1023 NOSIG RMK A3022 VCSH NW",
+        "visib": "5.59",
         "status": "updated",
         "source": "AOAWS",
-        "fetchedAt": 1797724662,
-        "checkedAt": 1797724661
+        "fetchedAt": 1797738888,
+        "checkedAt": 1797738887
     }
 ]
