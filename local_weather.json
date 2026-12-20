@@ -1,82 +1,82 @@
 [
     {
         "icaoId": "RCTP",
-        "obsTime": 1797737400,
-        "rawOb": "METAR RCTP 200330Z 02014KT 7000 -RA FEW008 BKN013 BKN025 13/12 Q1027 WS R05R NOSIG RMK A3034(F)",
-        "visib": "4.35",
+        "obsTime": 1797759000,
+        "rawOb": "METAR RCTP 200930Z 03016KT 9999 -RA FEW008 BKN016 BKN025 13/12 Q1026 NOSIG RMK A3032(A)",
+        "visib": "6.2",
         "status": "updated",
         "source": "AOAWS",
-        "fetchedAt": 1797738888,
-        "checkedAt": 1797738887
+        "fetchedAt": 1797760325,
+        "checkedAt": 1797760323
     },
     {
         "icaoId": "RCSS",
-        "obsTime": 1797737400,
-        "rawOb": "METAR RCSS 200330Z 08004KT 020V130 9999 -RA SCT008 BKN018 BKN025 14/11 Q1026 NOSIG RMK A3032(R)",
+        "obsTime": 1797759000,
+        "rawOb": "METAR RCSS 200930Z 08004KT 030V130 9999 -DZ FEW010 BKN025 BKN030 14/11 Q1026 NOSIG RMK A3032(G)",
         "visib": "6.2",
         "status": "updated",
         "source": "AOAWS",
-        "fetchedAt": 1797738888,
-        "checkedAt": 1797738887
+        "fetchedAt": 1797760325,
+        "checkedAt": 1797760323
     },
     {
         "icaoId": "RCKH",
-        "obsTime": 1797737400,
-        "rawOb": "METAR RCKH 200330Z 01010KT 9999 -RA FEW015 SCT033 BKN040 17/14 Q1020 NOSIG RMK A3012(B)",
+        "obsTime": 1797759000,
+        "rawOb": "METAR RCKH 200930Z 36006KT 320V030 9999 FEW015 SCT045 BKN095 18/13 Q1020 NOSIG RMK A3012(N)",
         "visib": "6.2",
         "status": "updated",
         "source": "AOAWS",
-        "fetchedAt": 1797738888,
-        "checkedAt": 1797738887
+        "fetchedAt": 1797760325,
+        "checkedAt": 1797760323
     },
     {
         "icaoId": "RCMQ",
-        "obsTime": 1797738300,
-        "rawOb": "SPECI RCMQ 200345Z 01023G33KT 9999 FEW003 BKN012 BKN060 14/12 Q1024 NOSIG RMK A3025",
+        "obsTime": 1797759000,
+        "rawOb": "METAR RCMQ 200930Z 01020G30KT 9999 VCSH FEW004 SCT010 OVC100 13/10 Q1023 NOSIG RMK A3022 VCSH SE",
         "visib": "6.2",
         "status": "updated",
         "source": "AOAWS",
-        "fetchedAt": 1797738888,
-        "checkedAt": 1797738887
+        "fetchedAt": 1797760325,
+        "checkedAt": 1797760323
     },
     {
         "icaoId": "RCBS",
-        "obsTime": 1797737400,
-        "rawOb": "METAR RCBS 200330Z 03011KT 350V060 9999 FEW018 SCT035 BKN120 15/10 Q1026 NOSIG RMK A3030(L)",
+        "obsTime": 1797759000,
+        "rawOb": "METAR RCBS 200930Z 05012KT 9999 FEW016 BKN035 BKN060 13/07 Q1026 NOSIG RMK A3030(X)",
         "visib": "6.2",
         "status": "updated",
         "source": "AOAWS",
-        "fetchedAt": 1797738888,
-        "checkedAt": 1797738887
+        "fetchedAt": 1797760325,
+        "checkedAt": 1797760323
     },
     {
         "icaoId": "RCNN",
-        "obsTime": 1797737400,
-        "rawOb": "METAR RCNN 200330Z 02024G34KT 9999 FEW010 BKN030 BKN050 19/13 Q1020 NOSIG RMK A3014",
+        "obsTime": 1797759000,
+        "rawOb": "METAR RCNN 200930Z 01014KT 9999 FEW010 SCT040 BKN080 15/10 Q1021 NOSIG RMK A3015",
         "visib": "6.2",
         "status": "updated",
         "source": "AOAWS",
-        "fetchedAt": 1797738888,
-        "checkedAt": 1797738887
+        "fetchedAt": 1797760325,
+        "checkedAt": 1797760323
     },
     {
         "icaoId": "RCYU",
-        "obsTime": 1797737520,
-        "rawOb": "SPECI RCYU 200332Z 02013G24KT 9999 -RA FEW012 BKN030 BKN050 20/14 Q1022 NOSIG RMK A3018",
+        "obsTime": 1797759000,
+        "rawOb": "METAR RCYU 200930Z 36012KT 9999 -RA FEW012 BKN030 BKN050 17/13 Q1023 NOSIG RMK A3022",
         "visib": "6.2",
         "status": "updated",
         "source": "AOAWS",
-        "fetchedAt": 1797738888,
-        "checkedAt": 1797738887
+        "fetchedAt": 1797760325,
+        "checkedAt": 1797760323
     },
     {
         "icaoId": "RCQC",
-        "obsTime": 1797737400,
-        "rawOb": "METAR RCQC 200330Z 03025G38KT 9000 VCSH SCT006 BKN018 BKN025 18/15 Q1023 NOSIG RMK A3022 VCSH NW",
+        "obsTime": 1797759000,
+        "rawOb": "METAR RCQC 200930Z 02028G38KT 9000 -RA SCT006 BKN020 BKN030 17/16 Q1022 NOSIG RMK A3018",
         "visib": "5.59",
         "status": "updated",
         "source": "AOAWS",
-        "fetchedAt": 1797738888,
-        "checkedAt": 1797738887
+        "fetchedAt": 1797760325,
+        "checkedAt": 1797760323
     }
 ]
