@@ -1,82 +1,82 @@
 [
     {
         "icaoId": "RCTP",
-        "obsTime": 1798398000,
-        "rawOb": "METAR RCTP 271900Z 06009KT 9999 FEW015 BKN100 13/08 Q1024 NOSIG RMK A3026(U)",
+        "obsTime": 1798410600,
+        "rawOb": "METAR RCTP 272230Z 07008KT 9999 FEW015 BKN080 12/08 Q1024 NOSIG RMK A3026(B)",
         "visib": "6.2",
         "status": "updated",
         "source": "AOAWS",
-        "fetchedAt": 1798398862,
-        "checkedAt": 1798398861
+        "fetchedAt": 1798412103,
+        "checkedAt": 1798412101
     },
     {
         "icaoId": "RCSS",
-        "obsTime": 1798398000,
-        "rawOb": "METAR RCSS 271900Z 10007KT 9999 FEW018 BKN040 13/07 Q1025 NOSIG RMK A3028(S)",
+        "obsTime": 1798410600,
+        "rawOb": "METAR RCSS 272230Z 11010KT 9999 FEW020 BKN080 13/07 Q1025 NOSIG RMK A3028(W)",
         "visib": "6.2",
         "status": "updated",
         "source": "AOAWS",
-        "fetchedAt": 1798398862,
-        "checkedAt": 1798398861
+        "fetchedAt": 1798412103,
+        "checkedAt": 1798412101
     },
     {
         "icaoId": "RCKH",
-        "obsTime": 1798398000,
-        "rawOb": "METAR RCKH 271900Z 02005KT 9999 FEW016 SCT040 BKN064 15/09 Q1021 NOSIG RMK A3017(Z)",
+        "obsTime": 1798410600,
+        "rawOb": "METAR RCKH 272230Z VRB01KT 9999 FEW015 BKN050 BKN100 15/11 Q1022 NOSIG RMK A3018(D)",
         "visib": "6.2",
         "status": "updated",
         "source": "AOAWS",
-        "fetchedAt": 1798398862,
-        "checkedAt": 1798398861
+        "fetchedAt": 1798412103,
+        "checkedAt": 1798412101
     },
     {
         "icaoId": "RCMQ",
-        "obsTime": 1798398000,
-        "rawOb": "METAR RCMQ 271900Z 02005KT 9999 FEW010 BKN060 11/08 Q1023 RMK A3022",
+        "obsTime": 1798410600,
+        "rawOb": "METAR RCMQ 272230Z 01005KT 9999 FEW010 BKN060 10/08 Q1023 NOSIG RMK A3022",
         "visib": "6.2",
         "status": "updated",
         "source": "AOAWS",
-        "fetchedAt": 1798398862,
-        "checkedAt": 1798398861
+        "fetchedAt": 1798412103,
+        "checkedAt": 1798412101
     },
     {
         "icaoId": "RCBS",
-        "obsTime": 1798376400,
-        "rawOb": "METAR RCBS 271300Z 05008KT CAVOK 09/01 Q1027 NOSIG RMK A3034(X)",
-        "visib": "",
+        "obsTime": 1798410600,
+        "rawOb": "METAR RCBS 272230Z 02006KT 9999 FEW020 SCT080 08/02 Q1025 NOSIG RMK A3028(B)",
+        "visib": "6.2",
         "status": "updated",
         "source": "AOAWS",
-        "fetchedAt": 1798398862,
-        "checkedAt": 1798398861
+        "fetchedAt": 1798412103,
+        "checkedAt": 1798412101
     },
     {
         "icaoId": "RCNN",
-        "obsTime": 1798398000,
-        "rawOb": "METAR RCNN 271900Z 02008KT 9999 FEW012 SCT040 BKN060 12/06 Q1022 RMK A3020",
+        "obsTime": 1798410600,
+        "rawOb": "METAR RCNN 272230Z 36006KT 9999 FEW012 BKN040 BKN060 12/07 Q1022 NOSIG RMK A3020",
         "visib": "6.2",
         "status": "updated",
         "source": "AOAWS",
-        "fetchedAt": 1798398862,
-        "checkedAt": 1798398861
+        "fetchedAt": 1798412103,
+        "checkedAt": 1798412101
     },
     {
         "icaoId": "RCYU",
-        "obsTime": 1798398000,
-        "rawOb": "METAR RCYU 271900Z 32003KT 9999 FEW012 SCT040 BKN060 14/12 Q1025 RMK A3027",
+        "obsTime": 1798410600,
+        "rawOb": "METAR RCYU 272230Z 21003KT 9999 FEW012 BKN030 BKN060 14/12 Q1025 NOSIG RMK A3029",
         "visib": "6.2",
         "status": "updated",
         "source": "AOAWS",
-        "fetchedAt": 1798398862,
-        "checkedAt": 1798398861
+        "fetchedAt": 1798412103,
+        "checkedAt": 1798412101
     },
     {
         "icaoId": "RCQC",
-        "obsTime": 1798398000,
-        "rawOb": "METAR RCQC 271900Z 02017G27KT 9999 FEW010 SCT025 BKN060 16/12 Q1023 RMK A3021",
+        "obsTime": 1798410600,
+        "rawOb": "METAR RCQC 272230Z 03017KT 9999 FEW010 SCT025 BKN060 16/14 Q1022 NOSIG RMK A3020",
         "visib": "6.2",
         "status": "updated",
         "source": "AOAWS",
-        "fetchedAt": 1798398862,
-        "checkedAt": 1798398861
+        "fetchedAt": 1798412103,
+        "checkedAt": 1798412101
     }
 ]
